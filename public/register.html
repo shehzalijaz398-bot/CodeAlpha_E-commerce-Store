@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — WINTERWEAR</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header id="siteNavbar"></header>
+
+  <main class="auth-split">
+    <div class="auth-visual">
+      <img
+        src="assets/images/winter-puffer.jpg"
+        alt="WINTERWEAR Insulated Puffer Collection"
+        onerror="this.onerror=null;this.src='assets/images/placeholder.svg';"
+      />
+      <div class="auth-visual-overlay">
+        <span class="section-eyebrow" style="color:var(--accent);">Join The Collection</span>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:2.3rem;line-height:1.15;margin-bottom:10px;">
+          Crafted for Sub-Zero Style.
+        </h2>
+        <p style="color:#cbd5e1;font-size:0.95rem;max-width:420px;">
+          Create your WINTERWEAR account for faster checkout, real-time order tracking, and winter archive drops.
+        </p>
+      </div>
+    </div>
+
+    <div class="auth-panel">
+      <div class="auth-card">
+        <div style="margin-bottom: 22px;">
+          <span class="section-eyebrow">New Member</span>
+          <h1 class="section-title" style="font-size: 1.75rem;">Create Account</h1>
+          <p class="section-subtitle" style="font-size: 0.9rem;">Sign up to shop the 2026 Winter Collection.</p>
+        </div>
+
+        <div id="authAlert" class="alert alert-error" role="alert"></div>
+
+        <form id="registerForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Hamza Tariq" autocomplete="name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="password" class="form-label">Password</label>
+            <div class="password-wrap">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                class="form-control"
+                placeholder="Minimum 6 characters"
+                autocomplete="new-password"
+                required
+              />
+              <button
+                type="button"
+                class="password-toggle-btn"
+                data-toggle-target="password"
+                aria-label="Show password"
+                aria-pressed="false"
+              >
+                <i data-lucide="eye"></i>
+              </button>
+            </div>
+            <div class="strength-bar" aria-hidden="true">
+              <div class="strength-fill" id="passwordStrengthFill"></div>
+            </div>
+            <span id="passwordStrengthText" style="display:block;font-size:0.78rem;color:var(--text-secondary);margin-top:5px;">
+              Use at least 6 characters with letters &amp; numbers.
+            </span>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword" class="form-label">Confirm Password</label>
+            <div class="password-wrap">
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                class="form-control"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+                required
+              />
+              <button
+                type="button"
+                class="password-toggle-btn"
+                data-toggle-target="confirmPassword"
+                aria-label="Show confirm password"
+                aria-pressed="false"
+              >
+                <i data-lucide="eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" id="registerSubmitBtn" class="btn btn-primary btn-full btn-lg">
+            Create Account
+          </button>
+        </form>
+
+        <p style="text-align: center; margin-top: 20px; font-size: 0.9rem; color: var(--text-secondary);">
+          Already have an account?
+          <a href="login.html" style="color: var(--text-primary); font-weight: 700; text-decoration: underline;">Sign in</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer halftone-footer" id="siteFooter"></footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>

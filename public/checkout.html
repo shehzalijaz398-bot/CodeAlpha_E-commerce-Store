@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — WINTERWEAR</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <strong>WINTERWEAR</strong> &mdash; Winter Looks Better On You &bull; Free Nationwide Delivery Over PKR 5,000
+  </div>
+
+  <header id="siteNavbar"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Complete Order</span>
+          <h1 class="section-title">Checkout</h1>
+          <p class="section-subtitle">Cash on Delivery &mdash; pay safely when your winter parcel arrives.</p>
+        </div>
+      </div>
+
+      <div id="checkoutContainer"></div>
+
+      <section style="margin-top: 56px;" id="myOrdersSection" hidden>
+        <div class="section-header" style="margin-bottom: 20px;">
+          <div>
+            <span class="section-eyebrow">Order History</span>
+            <h2 class="section-title" style="font-size: 1.5rem;">Your Recent Orders</h2>
+          </div>
+        </div>
+        <div id="myOrdersList" style="display: grid; gap: 16px;"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer halftone-footer" id="siteFooter"></footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>

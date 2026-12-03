@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F1F5F9"/>
+  <rect x="310" y="210" width="180" height="140" rx="16" fill="#E2E8F0"/>
+  <circle cx="360" cy="260" r="18" fill="#CBD5E1"/>
+  <path d="M325 330L375 280L415 315L445 290L475 330H325Z" fill="#94A3B8"/>
+  <text x="400" y="395" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">Product Image Unavailable</text>
+</svg>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WINTERWEAR — Winter Looks Better On You.</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <strong>WINTERWEAR</strong> &mdash; Winter Looks Better On You &bull; Free Nationwide Delivery Over PKR 5,000
+  </div>
+
+  <header id="siteNavbar"></header>
+
+  <main>
+    <!-- Asymmetric Editorial Winter Campaign Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">Autumn / Winter 2026 Campaign &bull; Winter Looks Better On You</span>
+          <h1 class="hero-title">
+            WINTER IS <span>YOUR SEASON.</span>
+          </h1>
+          <p class="hero-description">
+            Discover thoughtfully selected winter essentials designed for comfort, warmth and everyday style.
+          </p>
+          <div class="hero-cta-group">
+            <a href="products.html" class="btn btn-primary btn-lg">
+              Explore Collection
+              <i data-lucide="arrow-right" style="width:17px;height:17px;"></i>
+            </a>
+            <a href="products.html?newArrival=true" class="btn btn-secondary btn-lg">
+              Discover New Arrivals
+            </a>
+          </div>
+          <div class="hero-meta-strip">
+            <div>
+              <strong>42 Pieces</strong>
+              <span>14 Winter Categories</span>
+            </div>
+            <div>
+              <strong>Color Variants</strong>
+              <span>Live Fabric Previews</span>
+            </div>
+            <div>
+              <strong>Cash on Delivery</strong>
+              <span>Free Over PKR 5,000</span>
+            </div>
+          </div>
+          <a href="#categories" class="scroll-indicator">
+            <i data-lucide="arrow-down" style="width:15px;height:15px;"></i>
+            Scroll to Explore
+          </a>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              id="heroParallaxImg"
+              src="assets/images/winter-hero.jpg"
+              alt="WINTERWEAR Campaign Model in Tailored Winter Overcoat"
+              onerror="this.onerror=null;this.src='assets/images/placeholder.svg';"
+            />
+          </div>
+          <a href="products.html?category=Winter%20Jackets" class="hero-secondary-card" aria-label="View Classic Puffer Jacket">
+            <img src="assets/images/puffer-ice-blue.jpg" alt="Classic Puffer Jacket in Ice Blue" />
+            <span style="font-size:0.72rem;font-weight:700;display:block;color:var(--text-primary);">Classic Puffer</span>
+            <span style="font-size:0.7rem;color:var(--text-secondary);">PKR 5,499</span>
+          </a>
+          <div class="hero-editorial-tag">
+            <span class="section-eyebrow" style="margin-bottom:4px;">Featured Silhouette</span>
+            <strong style="font-size:0.92rem;display:block;">Oslo Double-Breasted Wool Coat</strong>
+            <span style="font-size:0.8rem;color:var(--text-secondary);">75% Virgin Wool &bull; PKR 24,500</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Winter Categories -->
+    <section class="section section-elevated reveal" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">The Wardrobe</span>
+            <h2 class="section-title">Featured Winter Categories</h2>
+          </div>
+          <a href="products.html" class="btn btn-secondary btn-sm">View All 14 Categories</a>
+        </div>
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Trending Winter Products -->
+    <section class="section reveal" id="trending">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Editorial Picks</span>
+            <h2 class="section-title">Trending Winter Pieces</h2>
+            <p class="section-subtitle">Click any color swatch below a piece to preview its fabric variant.</p>
+          </div>
+          <a href="products.html?sort=featured" class="btn btn-secondary btn-sm">Explore All</a>
+        </div>
+        <div class="products-grid" id="trendingProductsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Best-Selling Jackets -->
+    <section class="section section-elevated reveal" id="jackets">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Outerwear Icons</span>
+            <h2 class="section-title">Best-Selling Jackets &amp; Coats</h2>
+          </div>
+          <a href="products.html?category=Puffer%20Jackets" class="btn btn-secondary btn-sm">Shop Outerwear</a>
+        </div>
+        <div class="products-grid" id="jacketsProductsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Winter Campaign Split Banner -->
+    <section class="section reveal" style="padding-bottom:0;">
+      <div class="container">
+        <div class="campaign-banner">
+          <div class="campaign-body">
+            <span class="section-eyebrow">Seasonal Archive</span>
+            <h2 class="section-title" style="margin-bottom:14px;">Winter Sale &mdash; Up to 20% Off Selected Outerwear</h2>
+            <p style="color:var(--text-secondary);margin-bottom:24px;">
+              700-fill down puffers, shearling leather jackets, and merino knitwear crafted for enduring warmth.
+            </p>
+            <a href="products.html?discounted=true" class="btn btn-primary btn-lg">
+              Shop Winter Sale
+              <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+            </a>
+          </div>
+          <div class="campaign-media">
+            <img src="assets/images/puffer-beige.jpg" alt="WINTERWEAR Puffer Jacket in Warm Beige" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Premium Hoodie Collection -->
+    <section class="section reveal" id="hoodies">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">480 GSM Brushed Fleece</span>
+            <h2 class="section-title">Premium Hoodie Collection</h2>
+          </div>
+          <a href="products.html?category=Men's%20Hoodies" class="btn btn-secondary btn-sm">All Hoodies</a>
+        </div>
+        <div class="products-grid" id="hoodiesProductsGrid"></div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section section-elevated reveal" id="new-arrivals">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Just Dropped</span>
+            <h2 class="section-title">New Winter Arrivals</h2>
+          </div>
+          <a href="products.html?newArrival=true" class="btn btn-secondary btn-sm">Discover New Arrivals</a>
+        </div>
+        <div class="products-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Brand Introduction -->
+    <section class="section reveal" id="brand-story">
+      <div class="container">
+        <div class="campaign-banner">
+          <div class="campaign-body">
+            <span class="section-eyebrow">The WINTERWEAR Standard</span>
+            <h2 class="section-title" style="margin-bottom:14px;">Winter Looks Better On You.</h2>
+            <p style="color:var(--text-secondary);margin-bottom:16px;">
+              Every WINTERWEAR piece is built around three principles: sub-zero thermal engineering, breathable natural fibers like Australian merino wool, and architectural silhouettes that move effortlessly from city streets to alpine evenings.
+            </p>
+            <div style="display:flex;gap:24px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--border);font-size:0.84rem;color:var(--text-secondary);">
+              <span><strong style="color:var(--text-primary);display:block;">700-Fill Down</strong>Responsibly sourced</span>
+              <span><strong style="color:var(--text-primary);display:block;">480 GSM Fleece</strong>Brushed organic cotton</span>
+              <span><strong style="color:var(--text-primary);display:block;">100% Merino</strong>Itch-free warmth</span>
+            </div>
+          </div>
+          <div class="campaign-media">
+            <img src="assets/images/leather-camel.jpg" alt="WINTERWEAR Shearling Leather Craftsmanship" loading="lazy" onerror="this.onerror=null;this.src='assets/images/placeholder.svg';" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer halftone-footer" id="siteFooter"></footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>

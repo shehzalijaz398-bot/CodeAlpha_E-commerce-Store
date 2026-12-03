@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Winter Collection — WINTERWEAR</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <strong>WINTERWEAR</strong> &mdash; Winter Looks Better On You &bull; Free Nationwide Delivery Over PKR 5,000
+  </div>
+
+  <header id="siteNavbar"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 24px;">
+        <div>
+          <span class="section-eyebrow">Winterwear Studio</span>
+          <h1 class="section-title">Winter Collection</h1>
+          <p class="section-subtitle" id="productsCountText">Loading winter catalog...</p>
+        </div>
+        <button type="button" id="mobileFilterBtn" class="btn btn-secondary btn-sm mobile-filter-btn">
+          <i data-lucide="sliders-horizontal" style="width:16px;height:16px;"></i>
+          Filters
+        </button>
+      </div>
+
+      <div class="catalog-layout">
+        <aside class="filter-sidebar" id="filterSidebar" aria-label="Product Filters">
+          <div class="filter-header">
+            <strong style="font-size:0.92rem;">Refine Collection</strong>
+            <button type="button" id="clearFiltersBtn" class="btn btn-ghost btn-sm" style="padding:4px 8px;">Clear All</button>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Category</label>
+            <div class="custom-select" id="categoryDropdown" data-searchable="true"></div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Gender</label>
+            <div class="custom-select" id="genderDropdown"></div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Size</label>
+            <div class="custom-select" id="sizeDropdown"></div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Color</label>
+            <div class="custom-select" id="colorDropdown" data-searchable="true"></div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Price Range (PKR)</label>
+            <div class="custom-select" id="priceDropdown"></div>
+          </div>
+
+          <div class="filter-group" style="display:flex;flex-direction:column;gap:10px;padding-top:6px;">
+            <label style="display:flex;align-items:center;gap:8px;font-size:0.86rem;cursor:pointer;">
+              <input type="checkbox" id="inStockCheckbox" />
+              <span>In Stock Only</span>
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;font-size:0.86rem;cursor:pointer;">
+              <input type="checkbox" id="discountedCheckbox" />
+              <span>On Winter Sale</span>
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;font-size:0.86rem;cursor:pointer;">
+              <input type="checkbox" id="newArrivalCheckbox" />
+              <span>New Arrivals</span>
+            </label>
+          </div>
+        </aside>
+
+        <div>
+          <div class="toolbar">
+            <div class="search-box">
+              <i data-lucide="search"></i>
+              <input
+                type="text"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search puffers, wool coats, hoodies, merino..."
+              />
+            </div>
+            <div style="min-width: 210px;">
+              <div class="custom-select" id="sortDropdown"></div>
+            </div>
+          </div>
+
+          <div class="filter-chips" id="activeFilterChips"></div>
+
+          <div class="products-grid products-grid-catalog" id="productsGrid"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer halftone-footer" id="siteFooter"></footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>
